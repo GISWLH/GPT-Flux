@@ -1,5 +1,8 @@
 <!-- readme-visual-refresh:banner -->
-![GPT-Flux — hand-drawn project banner](assets/readme/banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png">
+  <img src="assets/readme/banner.png" width="100%" alt="GPT-Flux — pixel-art hover-bot on a floating island beside an eddy-covariance flux tower">
+</picture>
 <!-- /readme-visual-refresh:banner -->
 
 <div align="center">
@@ -157,12 +160,10 @@ See [CITATION.cff](CITATION.cff). Model weights: Apache 2.0 (base) — fine-tune
 ---
 
 <div align="center">
+<img src="assets/readme/logo.png" width="120" alt="GPT-Flux logo"><br>
 Built from 1,609 papers · Trained on 1 GPU · <b>Total cost $3.15</b>
 </div>
 
-<!-- readme-visual-refresh:artwork-source -->
-[Editable banner artwork · Excalidraw](assets/readme/banner.excalidraw)
-<!-- /readme-visual-refresh:artwork-source -->
 
 
 <!-- readme-visual-refresh:execution -->

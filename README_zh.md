@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-zh-dark.png">
+  <img src="assets/readme/banner-zh.png" width="100%" alt="GPT-Flux 像素风头图">
+</picture>
+
 <div align="center">
 
 # GPT-Flux
